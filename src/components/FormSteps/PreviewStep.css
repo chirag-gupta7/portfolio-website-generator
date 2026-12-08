@@ -1,0 +1,242 @@
+/* Preview Step Styles */
+.preview-step {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.preview-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.preview-header h3 {
+  color: #1e293b;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.preview-header p {
+  color: #64748b;
+  font-size: 1rem;
+}
+
+.preview-controls {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.view-toggle {
+  display: flex;
+  background: #f1f5f9;
+  border-radius: 8px;
+  padding: 0.25rem;
+}
+
+.view-toggle button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: transparent;
+  border: none;
+  color: #64748b;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.view-toggle button.active {
+  background: white;
+  color: #0ea5e9;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.preview-container {
+  background: #f8fafc;
+  padding: 2rem;
+  border-radius: 16px;
+  border: 2px solid #e2e8f0;
+}
+
+.data-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.summary-section {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.summary-section h4 {
+  color: #1e293b;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 0.5rem;
+}
+
+.summary-item {
+  display: flex;
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.summary-item strong {
+  color: #1e293b;
+  min-width: 120px;
+  margin-right: 1rem;
+}
+
+.summary-item span {
+  color: #64748b;
+  flex: 1;
+}
+
+.incomplete-warning {
+  background: #fef3c7;
+  border: 2px solid #f59e0b;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.incomplete-warning h4 {
+  color: #92400e;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.incomplete-warning p {
+  color: #92400e;
+  margin-bottom: 1rem;
+}
+
+.incomplete-warning ul {
+  color: #92400e;
+  margin-left: 1rem;
+}
+
+.incomplete-warning li {
+  margin-bottom: 0.25rem;
+}
+
+.preview-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 0;
+  border-top: 2px solid #e2e8f0;
+}
+
+.start-over-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background: transparent;
+  border: 2px solid #64748b;
+  color: #64748b;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.start-over-button:hover {
+  background: #64748b;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.download-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem 2rem;
+  background: #10b981;
+  border: 2px solid #10b981;
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.download-button:hover:not(:disabled) {
+  background: #059669;
+  border-color: #059669;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+}
+
+.download-button:disabled {
+  background: #9ca3af;
+  border-color: #9ca3af;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.spinning {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.download-info {
+  background: #ecfdf5;
+  border: 2px solid #10b981;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.download-info h4 {
+  color: #065f46;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.download-info ul {
+  color: #065f46;
+  margin-left: 1rem;
+}
+
+.download-info li {
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .preview-actions {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .start-over-button,
+  .download-button {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .preview-container {
+    padding: 1rem;
+  }
+  
+  .summary-item {
+    flex-direction: column;
+  }
+  
+  .summary-item strong {
+    min-width: auto;
+    margin-right: 0;
+    margin-bottom: 0.25rem;
+  }
+}

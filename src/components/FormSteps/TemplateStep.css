@@ -1,0 +1,253 @@
+/* Template Step Styles */
+.template-step {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.template-selection h3,
+.theme-selection h3 {
+  color: #1e293b;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.section-description {
+  color: #64748b;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+}
+
+.templates-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.template-card {
+  background: white;
+  border: 3px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.template-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.template-card.selected {
+  border-color: #0ea5e9;
+  background: #f0f9ff;
+}
+
+.template-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.template-icon {
+  margin-bottom: 1rem;
+  color: #0ea5e9;
+}
+
+.mockup {
+  width: 200px;
+  height: 120px;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 0.5rem;
+  background: white;
+}
+
+.mockup-header {
+  height: 12px;
+  background: #e2e8f0;
+  border-radius: 2px;
+  margin-bottom: 0.5rem;
+}
+
+.mockup-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.mockup-text {
+  height: 8px;
+  background: #cbd5e0;
+  border-radius: 2px;
+}
+
+.mockup-text.short {
+  width: 60%;
+}
+
+.mockup-cards {
+  display: flex;
+  gap: 0.25rem;
+  margin-top: 0.5rem;
+}
+
+.mockup-card {
+  flex: 1;
+  height: 20px;
+  background: #f1f5f9;
+  border-radius: 2px;
+}
+
+/* Template-specific mockup styles */
+.mockup.modern .mockup-header { background: linear-gradient(90deg, #0ea5e9, #3b82f6); }
+.mockup.creative .mockup-header { background: linear-gradient(90deg, #8b5cf6, #ec4899); }
+.mockup.professional .mockup-header { background: linear-gradient(90deg, #1e40af, #64748b); }
+
+.template-info h4 {
+  color: #1e293b;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.template-info p {
+  color: #64748b;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+.template-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.feature-tag {
+  background: #e0f2fe;
+  color: #0369a1;
+  padding: 0.25rem 0.5rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.selected-indicator {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 32px;
+  height: 32px;
+  background: #10b981;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+}
+
+.theme-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.theme-option {
+  background: white;
+  border: 3px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.theme-option:hover {
+  transform: translateY(-2px);
+}
+
+.theme-option.selected {
+  border-color: #0ea5e9;
+  background: #f0f9ff;
+}
+
+.theme-preview {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.theme-preview.light {
+  background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+  color: #0ea5e9;
+}
+
+.theme-preview.dark {
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  color: #60a5fa;
+}
+
+.theme-info h4 {
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+}
+
+.theme-info p {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.template-summary {
+  background: #f8fafc;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 2px solid #e2e8f0;
+}
+
+.template-summary h3 {
+  color: #1e293b;
+  margin-bottom: 1rem;
+  font-size: 1.25rem;
+}
+
+.selection-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.selected-template,
+.selected-theme {
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+.selected-template strong,
+.selected-theme strong {
+  color: #1e293b;
+}
+
+@media (max-width: 768px) {
+  .templates-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .theme-options {
+    grid-template-columns: 1fr;
+  }
+  
+  .template-card,
+  .theme-option {
+    padding: 1rem;
+  }
+}

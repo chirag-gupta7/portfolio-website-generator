@@ -1,0 +1,62 @@
+/* Step Navigation Styles */
+.step-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 2rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.nav-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border: 2px solid;
+  border-radius: 8px;
+  background: transparent;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.prev-button {
+  border-color: #64748b;
+  color: #64748b;
+}
+
+.prev-button:hover:not(:disabled) {
+  background: #64748b;
+  color: white;
+  transform: translateX(-2px);
+}
+
+.next-button {
+  border-color: #0ea5e9;
+  color: #0ea5e9;
+}
+
+.next-button:hover:not(:disabled) {
+  background: #0ea5e9;
+  color: white;
+  transform: translateX(2px);
+}
+
+.nav-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+@media (max-width: 768px) {
+  .step-navigation {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .nav-button {
+    width: 100%;
+    justify-content: center;
+  }
+}
